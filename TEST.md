@@ -30,7 +30,7 @@ python3 -c "t=open('/tmp/out-ts-1/entry.txt',encoding='utf-8').read(); print(len
 wc -c /tmp/out-ts-1/entry.txt
 ```
 
-The entry is 924 characters (930 bytes), inside the required 1–1000
+The entry is 955 characters (961 bytes), inside the required 1–1000
 character range, non-blank, with no trailing newline.
 
 ## Content check

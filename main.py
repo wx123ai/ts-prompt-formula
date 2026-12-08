@@ -3,7 +3,7 @@
 
 Writes the formula to $MAKEFUN_OUTPUT_DIR/entry.txt (default /output)
 and prints it. Standard library only: no network, no clock, no
-randomness, so two runs are byte-identical. The formula is 924
+randomness, so two runs are byte-identical. The formula is 955
 characters, inside the bounty's 1-1000 character gate.
 """
 import os
@@ -17,7 +17,7 @@ FORMULA = (
     "CONSTRAINTS: strict TS (strict, noImplicitAny); no `any`, no "
     "`as unknown as`, no @ts-ignore/@ts-expect-error, no non-null `!`; "
     "every function fully typed; no dead code, no TODOs; errors as typed "
-    "Result types \u2014 never throw strings; handle every failure path.\n"
+    "Result types \u2014 never throw strings; handle every failure path; never swallow errors silently.\n"
     "QUALITY: unit tests for every public function plus one happy-path "
     "end-to-end test; `npm run build && npm test && npm run lint` must "
     "pass with zero errors or warnings.\n"
